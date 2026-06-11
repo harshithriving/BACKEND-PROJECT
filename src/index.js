@@ -11,7 +11,16 @@ const app = express();
 
 import db_connection from "./db/db_connection.js";
 
-db_connection();
+db_connection()
+
+.then (()=>{
+    app.listen(process.env.PORT || 800 , ()=>{
+        console.log(`Server is listening on ${process.env.PORT}`);
+    })
+})
+.catch((err)=>{
+    console.log("CONEECTION FAILED");
+})
 
 
 
