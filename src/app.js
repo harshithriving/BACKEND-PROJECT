@@ -23,6 +23,8 @@ app.use(express.json({
     limit: "16kb"
 }))
 
+
+//url receving through frontend.
 app.use(express.urlencoded({
     extended: true,
     limit: "16kb"

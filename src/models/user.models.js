@@ -90,7 +90,9 @@ userSchema.methods.generateAccessToken = ()=>{
           fullname: this.fullname
 
         },
+        // access token secret 
         process.env.ACCESS_TOKEN_SECRET,
+        //access token expiry
         {
           expiresIn: process.env.ACCESS_TOKEN_EXPIRY
         }
